@@ -66,6 +66,7 @@ Because stake is withheld from spending for 520 blocks, if you do need to keep y
 Block reward is based on [[Coin-Age]] parameter and proof-of-stake [[difficulty]]. A reward can be calculated using formula 
 
 ```
-nProofReward = min(10, CoinAge / 3650 * (difficulty / 0.03125) ^ (1/3))
+nProofReward = min(10, CoinAge * (0.03125 / difficulty) ^ (1 / 3) * 33 / (365 * 33 + 8));
 ```
+
 In other words, a reward is limited by 10 coins value, starts from 1 coin per Coin-Year and cut a half every 8x multiply of difficulty. 
