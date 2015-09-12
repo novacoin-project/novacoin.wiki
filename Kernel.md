@@ -9,3 +9,5 @@ nTxPrevOffset  | unsigned int      | 4      | Offset of previous transaction ins
 nTxPrevTime    | unsigned int      | 4      | Timestamp of previous [[transaction]], used to reduce the chance of nodes generating coinstake kernel at the same time.
 nPrevoutNum    | unsigned int      | 4      | Output number of previous transaction, used to reduce the chance of nodes generating coinstake kernel at the same time.
 nTimeTx        | unsigned int      | 4      | Current timestamp
+
+Neither block nor transaction hash should be used here as they can be generated in vast quantities so as to generate blocks faster, degrading the system back into a proof-of-work situation.
