@@ -1,5 +1,5 @@
 #### Kernel structure
-Coinstake kernel it's a virtual structure which created during proof-of-stake block validation attempt. This structure exists in database and memory, but not on the network. The kernel parameters are described in the following table. 
+Coinstake kernel is a virtual structure which is created during proof-of-stake block validation attempt. This structure exists in database and memory, but not on the network. Kernel parameters are described in the following table. 
 
 Field          | Type              | sizeof | Description
 ---------------|:-----------------:|:------:|-------------
